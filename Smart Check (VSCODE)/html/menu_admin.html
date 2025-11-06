@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do Administrador</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <!-- Barra lateral -->
+    <aside class="sidebar">
+      <h2>Sistema de Check-in</h2>
+      <nav>
+        <ul>
+          <li><a href="#" id="criarEventoBtn">Criar Evento</a></li>
+          <li><a href="#" id="gerarQrBtn">Gerar QR Code</a></li>
+          <li><a href="#" id="relatoriosBtn">Relatórios</a></li>
+          <li><a href="#" id="aprovarBtn">Aprovar Cadastros</a></li>
+          <li><a href="#" id="historicoBtn">Histórico</a></li>
+          <li><a href="index.html" class="logout">Sair</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="main-content">
+      <header>
+        <h1>Bem-vindo, Administrador 👋</h1>
+        <p>Gerencie eventos, presenças e usuários do sistema.</p>
+      </header>
+
+      <section class="cards">
+        <div class="card" id="card-eventos">
+          <h3>Eventos</h3>
+          <p>Crie e edite eventos ativos.</p>
+          <button onclick="abrirTela('criarEvento')">Acessar</button>
+        </div>
+
+        <div class="card" id="card-qr">
+          <h3>QR Codes</h3>
+          <p>Gere códigos de presença para os eventos.</p>
+          <button onclick="abrirTela('gerarQr')">Acessar</button>
+        </div>
+
+        <div class="card" id="card-relatorios">
+          <h3>Relatórios</h3>
+          <p>Exporte presenças em Excel ou PDF.</p>
+          <button onclick="abrirTela('relatorios')">Acessar</button>
+        </div>
+
+        <div class="card" id="card-aprovacao">
+          <h3>Cadastros Pendentes</h3>
+          <p>Aprove ou rejeite solicitações de alunos.</p>
+          <button onclick="abrirTela('aprovarCadastros')">Acessar</button>
+        </div>
+
+        <div class="card" id="card-historico">
+          <h3>Histórico</h3>
+          <p>Veja presenças e participações anteriores.</p>
+          <button onclick="abrirTela('historico')">Acessar</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

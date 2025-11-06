@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Aluno</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="register-container">
+    <h2>Crie sua conta</h2>
+    <p>Preencha os dados abaixo para solicitar acesso ao sistema de presença.</p>
+
+    <form id="registerForm">
+      <label for="nomeCompleto">Nome completo:</label>
+      <input type="text" id="nomeCompleto" placeholder="Digite seu nome completo" name="nomeCompleto" required />
+
+      <label for="matricula">Matrícula:</label>
+      <input type="text" id="matricula" placeholder="Digite sua matrícula" name="matricula" required />
+
+      <label for="emailInstitucional">E-mail institucional:</label>
+      <input type="email" id="emailInstitucional" placeholder="Digite seu E-mail" name="emailInstitucional" required />
+
+      <label for="login">Login:</label>
+      <input type="text" id="login" placeholder="Digite seu login" name="login" required />
+
+      <label for="senha">Senha:</label>
+      <input type="password" id="senha" placeholder="Digite uma senha" name="senha" required />
+
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <p class="back-login">
+      Já tem uma conta?
+      <a href="/index.html">Voltar para o login</a>
+    </p>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>
